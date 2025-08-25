@@ -59,6 +59,9 @@
 
 
                         </div>
+                        <div class="card-footer d-flex justify-content-end">
+                            {{$users->links()}}
+                        </div>
                     </div>
                 </div>
 
@@ -127,6 +130,7 @@
 
 
                     </div>
+
                     <div class="modal-footer">
                         <button type="button" class="btn btn-secondary" data-dismiss="modal"><i class="fa fa-times mr-1"></i>Cancel</button>
                         <button type="submit" class="btn btn-primary"><i class="fa fa-save mr-1"></i>
